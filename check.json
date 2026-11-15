@@ -1,0 +1,10 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "pieces": 8,
+    "rotated": true
+  }
+}
