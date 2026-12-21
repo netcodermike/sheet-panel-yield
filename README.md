@@ -20,3 +20,9 @@ Use positive integer dimensions in consistent units and nonnegative kerf between
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `unusedArea`
+
+Sheet area outside the finished panels in square input units, including kerf.
+
+Each JSON object must use unique field names, including nested records.
